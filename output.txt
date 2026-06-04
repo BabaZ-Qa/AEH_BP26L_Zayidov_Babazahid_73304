@@ -1,0 +1,10 @@
+----- FILE ANALYSIS -----
+Total Number of Lines: 3
+
+Word Occurrences:
+with : 1
+java : 3
+is : 2
+easy : 1
+fun : 1
+programming : 1
