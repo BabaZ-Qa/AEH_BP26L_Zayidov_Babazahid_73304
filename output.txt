@@ -1,0 +1,8 @@
+Sorted Content:
+----------------
+Apple
+Banana
+Grape
+Orange
+
+Number of lines: 4
